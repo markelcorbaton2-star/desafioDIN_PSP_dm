@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("APP1_Proyecto_DIN_PSP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+595095ae8f719a89ebd125c3613874e4d41d23d8")]
 [assembly: System.Reflection.AssemblyProductAttribute("APP1_Proyecto_DIN_PSP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("APP1_Proyecto_DIN_PSP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
