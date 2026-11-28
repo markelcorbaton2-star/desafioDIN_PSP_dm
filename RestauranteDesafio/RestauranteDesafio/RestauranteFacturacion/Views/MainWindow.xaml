@@ -1,0 +1,120 @@
+<Window x:Class="RestauranteFacturacion.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Restaurante · Servicio de facturación (App 2)" Height="680" Width="1100"
+        MinHeight="520" MinWidth="900" WindowStartupLocation="CenterScreen"
+        Loaded="Window_Loaded" Closing="Window_Closing">
+    <DockPanel>
+
+        <Menu DockPanel.Dock="Top" Background="White">
+            <MenuItem Header="_Archivo">
+                <MenuItem Header="_Limpiar registro" Command="{Binding LimpiarCommand}"/>
+                <Separator/>
+                <MenuItem Header="_Salir" Command="{Binding SalirCommand}"/>
+            </MenuItem>
+            <MenuItem Header="A_yuda">
+                <MenuItem Header="_Acerca de / Autores" Command="{Binding AcercaDeCommand}"/>
+            </MenuItem>
+        </Menu>
+
+        <Border DockPanel.Dock="Top" Background="{StaticResource Oscuro}" Padding="16,10">
+            <DockPanel>
+                <Image DockPanel.Dock="Left" Source="/Assets/logo.png" Width="42" Height="42" Margin="0,0,12,0"/>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock Text="Servicio de facturación" Foreground="White" FontSize="18" FontWeight="Bold"/>
+                    <TextBlock Text="App 2 · recibe peticiones por Named Pipes, calcula la factura y responde en JSON"
+                               Foreground="#D9CFC4" FontSize="12"/>
+                </StackPanel>
+            </DockPanel>
+        </Border>
+
+        <StatusBar DockPanel.Dock="Bottom">
+            <StatusBarItem>
+                <StackPanel Orientation="Horizontal">
+                    <Ellipse Width="10" Height="10" Fill="{StaticResource Correcto}" Margin="0,0,8,0" VerticalAlignment="Center"/>
+                    <TextBlock Text="{Binding EstadoServidor}"/>
+                </StackPanel>
+            </StatusBarItem>
+            <StatusBarItem HorizontalAlignment="Right">
+                <TextBlock Text="Tubería: RestauranteFacturacionPipe"/>
+            </StatusBarItem>
+        </StatusBar>
+
+        <Grid Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Resumen -->
+            <UniformGrid Grid.Row="0" Rows="1" Margin="0,0,0,4">
+                <Border Background="White" BorderBrush="{StaticResource Borde}" BorderThickness="1" CornerRadius="6" Padding="14,10" Margin="6">
+                    <StackPanel>
+                        <TextBlock Text="Peticiones recibidas" Foreground="Gray"/>
+                        <TextBlock Text="{Binding Total}" FontSize="26" FontWeight="Bold"/>
+                    </StackPanel>
+                </Border>
+                <Border Background="White" BorderBrush="{StaticResource Borde}" BorderThickness="1" CornerRadius="6" Padding="14,10" Margin="6">
+                    <StackPanel>
+                        <TextBlock Text="Procesadas correctamente" Foreground="Gray"/>
+                        <TextBlock Text="{Binding Correctas}" FontSize="26" FontWeight="Bold" Foreground="{StaticResource Correcto}"/>
+                    </StackPanel>
+                </Border>
+                <Border Background="White" BorderBrush="{StaticResource Borde}" BorderThickness="1" CornerRadius="6" Padding="14,10" Margin="6">
+                    <StackPanel>
+                        <TextBlock Text="Con error" Foreground="Gray"/>
+                        <TextBlock Text="{Binding ConError}" FontSize="26" FontWeight="Bold" Foreground="{StaticResource ErrorBrush}"/>
+                    </StackPanel>
+                </Border>
+            </UniformGrid>
+
+            <!-- Registro de peticiones -->
+            <GroupBox Header="Registro de peticiones (doble clic para ver el detalle)" Grid.Row="1">
+                <DockPanel>
+                    <DockPanel DockPanel.Dock="Top" Margin="6,0,6,0">
+                        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                            <Button Content="Ver detalle" Command="{Binding VerDetalleCommand}" Margin="0,0,8,8"/>
+                            <Button Content="Limpiar registro" Command="{Binding LimpiarCommand}"
+                                    Style="{StaticResource BotonPeligro}" Margin="0,0,0,8"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <Label Content="Mostrar:" VerticalAlignment="Center" Margin="0,0,8,8"/>
+                            <ComboBox ItemsSource="{Binding Filtros}" SelectedItem="{Binding FiltroEstado, Mode=TwoWay}" Width="150"/>
+                        </StackPanel>
+                    </DockPanel>
+
+                    <DataGrid ItemsSource="{Binding Registro}" SelectedItem="{Binding PeticionSeleccionada, Mode=TwoWay}">
+                        <DataGrid.InputBindings>
+                            <MouseBinding MouseAction="LeftDoubleClick" Command="{Binding VerDetalleCommand}"/>
+                        </DataGrid.InputBindings>
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID de petición" Binding="{Binding IdPeticion}" Width="190"/>
+                            <DataGridTextColumn Header="Fecha y hora de recepción"
+                                                Binding="{Binding FechaRecepcion, StringFormat=dd/MM/yyyy HH:mm:ss}" Width="170"/>
+                            <DataGridTextColumn Header="Tipo de operación" Binding="{Binding TipoOperacion}" Width="140"/>
+                            <DataGridTemplateColumn Header="Estado final" Width="170">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <TextBlock Text="{Binding EstadoFinal}" VerticalAlignment="Center" Padding="6,0" FontWeight="SemiBold">
+                                            <TextBlock.Style>
+                                                <Style TargetType="TextBlock">
+                                                    <Setter Property="Foreground" Value="{StaticResource ErrorBrush}"/>
+                                                    <Style.Triggers>
+                                                        <DataTrigger Binding="{Binding EstadoFinal}" Value="Procesada correctamente">
+                                                            <Setter Property="Foreground" Value="{StaticResource Correcto}"/>
+                                                        </DataTrigger>
+                                                    </Style.Triggers>
+                                                </Style>
+                                            </TextBlock.Style>
+                                        </TextBlock>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTextColumn Header="Error técnico" Binding="{Binding ErrorTecnico}" Width="*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+            </GroupBox>
+        </Grid>
+    </DockPanel>
+</Window>

@@ -1,0 +1,37 @@
+<UserControl x:Class="RestauranteGestion.Views.PlatosView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="340"/>
+        </Grid.ColumnDefinitions>
+
+        <GroupBox Header="Carta de platos" Grid.Column="0">
+            <DataGrid ItemsSource="{Binding Platos}" SelectedItem="{Binding PlatoSeleccionado, Mode=TwoWay}">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding IdPlato}" Width="50"/>
+                    <DataGridTextColumn Header="Nombre" Binding="{Binding Nombre}" Width="*"/>
+                    <DataGridTextColumn Header="Precio" Binding="{Binding Precio, StringFormat=C2}" Width="110"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </GroupBox>
+
+        <GroupBox Header="{Binding Titulo}" Grid.Column="1">
+            <StackPanel>
+                <Label Content="Nombre del plato"/>
+                <TextBox Text="{Binding Nombre, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                <Label Content="Precio (€, IVA incluido)"/>
+                <TextBox Text="{Binding PrecioTexto, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+
+                <TextBlock Text="{Binding Mensaje}" Style="{StaticResource TextoError}"/>
+
+                <WrapPanel>
+                    <Button Content="Nuevo" Command="{Binding NuevoCommand}" Style="{StaticResource BotonSecundario}"/>
+                    <Button Content="Guardar" Command="{Binding GuardarCommand}"/>
+                    <Button Content="Eliminar" Command="{Binding EliminarCommand}" Style="{StaticResource BotonPeligro}"/>
+                </WrapPanel>
+            </StackPanel>
+        </GroupBox>
+    </Grid>
+</UserControl>

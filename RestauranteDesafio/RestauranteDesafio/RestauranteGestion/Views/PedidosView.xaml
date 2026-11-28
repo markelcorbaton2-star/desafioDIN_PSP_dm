@@ -1,0 +1,94 @@
+<UserControl x:Class="RestauranteGestion.Views.PedidosView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1.1*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="340"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Listado de pedidos -->
+        <GroupBox Header="Pedidos" Grid.Row="0" Grid.Column="0">
+            <DataGrid ItemsSource="{Binding Pedidos}" SelectedItem="{Binding PedidoSeleccionado, Mode=TwoWay}">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding IdPedido}" Width="45"/>
+                    <DataGridTextColumn Header="Pedido" Binding="{Binding Nombre}" Width="*"/>
+                    <DataGridTextColumn Header="Fecha" Binding="{Binding FechaPedido, StringFormat=dd/MM/yyyy}" Width="95"/>
+                    <DataGridTextColumn Header="Cliente" Binding="{Binding ClienteNombre}" Width="*"/>
+                    <DataGridTextColumn Header="Empleado" Binding="{Binding EmpleadoNombre}" Width="*"/>
+                    <DataGridTextColumn Header="Total" Binding="{Binding Total, StringFormat=C2}" Width="90"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </GroupBox>
+
+        <!-- Formulario del pedido -->
+        <GroupBox Header="{Binding Titulo}" Grid.Row="0" Grid.Column="1">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <StackPanel>
+                    <Label Content="Nombre del pedido"/>
+                    <TextBox Text="{Binding Nombre, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                    <Label Content="Fecha"/>
+                    <DatePicker SelectedDate="{Binding Fecha, Mode=TwoWay}"/>
+                    <Label Content="Cliente"/>
+                    <ComboBox ItemsSource="{Binding Clientes}" DisplayMemberPath="Nombre"
+                              SelectedValuePath="IdCliente" SelectedValue="{Binding ClienteId, Mode=TwoWay}"/>
+                    <Label Content="Empleado"/>
+                    <ComboBox ItemsSource="{Binding Empleados}" DisplayMemberPath="Nombre"
+                              SelectedValuePath="IdEmpleado" SelectedValue="{Binding EmpleadoId, Mode=TwoWay}"/>
+
+                    <TextBlock Text="{Binding Mensaje}" Style="{StaticResource TextoError}"/>
+
+                    <WrapPanel>
+                        <Button Content="Nuevo" Command="{Binding NuevoCommand}" Style="{StaticResource BotonSecundario}"/>
+                        <Button Content="Guardar" Command="{Binding GuardarCommand}"/>
+                        <Button Content="Eliminar" Command="{Binding EliminarCommand}" Style="{StaticResource BotonPeligro}"/>
+                    </WrapPanel>
+                </StackPanel>
+            </ScrollViewer>
+        </GroupBox>
+
+        <!-- Líneas del pedido (relación N:M con Platos) -->
+        <GroupBox Header="Platos del pedido seleccionado" Grid.Row="1" Grid.Column="0">
+            <DataGrid ItemsSource="{Binding Lineas}" SelectedItem="{Binding LineaSeleccionada, Mode=TwoWay}">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Plato" Binding="{Binding PlatoNombre}" Width="*"/>
+                    <DataGridTextColumn Header="Precio" Binding="{Binding Precio, StringFormat=C2}" Width="90"/>
+                    <DataGridTextColumn Header="Cantidad" Binding="{Binding Cantidad}" Width="80"/>
+                    <DataGridTextColumn Header="Subtotal" Binding="{Binding Subtotal, StringFormat=C2}" Width="100"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </GroupBox>
+
+        <GroupBox Header="Añadir plato" Grid.Row="1" Grid.Column="1">
+            <DockPanel>
+                <StackPanel DockPanel.Dock="Bottom">
+                    <TextBlock Text="{Binding MensajeLinea}" Style="{StaticResource TextoError}"/>
+                    <WrapPanel>
+                        <Button Content="Añadir / actualizar" Command="{Binding AnadirLineaCommand}"/>
+                        <Button Content="Quitar línea" Command="{Binding QuitarLineaCommand}" Style="{StaticResource BotonPeligro}"/>
+                    </WrapPanel>
+                </StackPanel>
+                <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" Margin="0,6,0,8">
+                    <Label Content="Cantidad" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                    <TextBox Text="{Binding CantidadTexto, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                             Width="70" Margin="0"/>
+                </StackPanel>
+                <ListBox ItemsSource="{Binding Platos}" SelectedItem="{Binding PlatoSeleccionado, Mode=TwoWay}"
+                         BorderBrush="{StaticResource Borde}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="{Binding Nombre}" Width="190"/>
+                                <TextBlock Text="{Binding Precio, StringFormat=C2}" Foreground="Gray"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </DockPanel>
+        </GroupBox>
+    </Grid>
+</UserControl>
