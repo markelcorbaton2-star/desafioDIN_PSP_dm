@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\df335\\source\\repos\\APP1_Proyecto_DIN_PSP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|c:\\users\\df335\\source\\repos\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|solutionrelative:app1_proyecto_din_psp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\df335\\source\\repos\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "APP1_Proyecto_DIN_PSP\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\df335\\source\\repos\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\MainWindow.xaml",
+              "RelativeToolTip": "APP1_Proyecto_DIN_PSP\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-28T16:45:23.217Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
