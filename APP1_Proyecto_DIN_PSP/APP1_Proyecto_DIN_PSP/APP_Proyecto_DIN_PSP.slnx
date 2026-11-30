@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="APP1_Proyecto_DIN_PSP/APP1_Proyecto_DIN_PSP.csproj" />
+  <Project Path="App2/App2.csproj" Id="efc90f41-40d6-40e0-baf7-8901ffbe00d5" />
+</Solution>

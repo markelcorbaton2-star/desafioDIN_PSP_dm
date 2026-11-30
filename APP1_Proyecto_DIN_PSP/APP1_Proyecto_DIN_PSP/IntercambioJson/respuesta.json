@@ -1,0 +1,23 @@
+{
+  "idFactura": 2,
+  "idCliente": 2,
+  "idPedido": 2,
+  "estado": "Procesada correctamente",
+  "lineas": [
+    {
+      "idPlato": 2,
+      "nombre": "Ensalada C\u00E9sar",
+      "cantidad": 1000,
+      "precio": 7.80,
+      "importe": 7800.00
+    },
+    {
+      "idPlato": 4,
+      "nombre": "Patatas Fritas",
+      "cantidad": 1000,
+      "precio": 4.50,
+      "importe": 4500.00
+    }
+  ],
+  "total": 12300.00
+}

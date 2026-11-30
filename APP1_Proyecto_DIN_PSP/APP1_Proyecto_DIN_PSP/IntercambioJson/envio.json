@@ -1,0 +1,33 @@
+{
+  "idFactura": 2,
+  "cliente": {
+    "idCliente": 2,
+    "nombre": "Carlos G\u00F3mez",
+    "telefono": "699887766",
+    "email": "carlos@email.com"
+  },
+  "pedido": {
+    "idPedido": 2,
+    "nombre": "Mesa 2",
+    "fechaPedido": "2026-06-06",
+    "empleado": {
+      "idEmpleado": 3,
+      "nombre": "Sof\u00EDa Castro",
+      "puesto": "Camarera"
+    }
+  },
+  "detalle": [
+    {
+      "idPlato": 2,
+      "nombre": "Ensalada C\u00E9sar",
+      "precio": 7.80,
+      "cantidad": 1000
+    },
+    {
+      "idPlato": 4,
+      "nombre": "Patatas Fritas",
+      "precio": 4.50,
+      "cantidad": 1000
+    }
+  ]
+}
