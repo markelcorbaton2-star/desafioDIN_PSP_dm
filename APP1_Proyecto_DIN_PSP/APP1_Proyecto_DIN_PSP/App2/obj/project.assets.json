@@ -8,19 +8,24 @@
     "net8.0-windows": []
   },
   "packageFolders": {
-    "C:\\Users\\User\\.nuget\\packages\\": {}
+    "C:\\Users\\df335\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\App2.csproj",
+      "projectUniqueName": "C:\\Users\\df335\\Desktop\\Proyecto DIN-PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\App2.csproj",
       "projectName": "App2",
-      "projectPath": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\App2.csproj",
-      "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\obj\\",
+      "projectPath": "C:\\Users\\df335\\Desktop\\Proyecto DIN-PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\App2.csproj",
+      "packagesPath": "C:\\Users\\df335\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\df335\\Desktop\\Proyecto DIN-PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\df335\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [

@@ -1,12 +1,71 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\df335\\Desktop\\Proyecto DIN-PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|c:\\users\\df335\\desktop\\proyecto din-psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|solutionrelative:app1_proyecto_din_psp\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC90F41-40D6-40E0-BAF7-8901FFBE00D5}|App2\\App2.csproj|c:\\users\\df335\\desktop\\proyecto din-psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app2\\jsonmodels\\jsonpipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFC90F41-40D6-40E0-BAF7-8901FFBE00D5}|App2\\App2.csproj|solutionrelative:app2\\jsonmodels\\jsonpipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|c:\\users\\df335\\desktop\\proyecto din-psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\data\\jsonpipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|solutionrelative:app1_proyecto_din_psp\\data\\jsonpipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\df335\\Desktop\\Proyecto DIN-PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "APP1_Proyecto_DIN_PSP\\ViewModels\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\df335\\Desktop\\Proyecto DIN-PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "APP1_Proyecto_DIN_PSP\\ViewModels\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T08:08:41.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JsonPipe.cs",
+              "DocumentMoniker": "C:\\Users\\df335\\Desktop\\Proyecto DIN-PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\JsonModels\\JsonPipe.cs",
+              "RelativeDocumentMoniker": "App2\\JsonModels\\JsonPipe.cs",
+              "ToolTip": "C:\\Users\\df335\\Desktop\\Proyecto DIN-PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\JsonModels\\JsonPipe.cs",
+              "RelativeToolTip": "App2\\JsonModels\\JsonPipe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T08:07:40.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JsonPipe.cs",
+              "DocumentMoniker": "C:\\Users\\df335\\Desktop\\Proyecto DIN-PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\Data\\JsonPipe.cs",
+              "RelativeDocumentMoniker": "APP1_Proyecto_DIN_PSP\\Data\\JsonPipe.cs",
+              "ToolTip": "C:\\Users\\df335\\Desktop\\Proyecto DIN-PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\Data\\JsonPipe.cs",
+              "RelativeToolTip": "APP1_Proyecto_DIN_PSP\\Data\\JsonPipe.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T08:07:09.712Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

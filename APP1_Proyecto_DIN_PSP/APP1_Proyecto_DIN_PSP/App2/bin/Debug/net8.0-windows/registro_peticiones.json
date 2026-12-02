@@ -26,5 +26,19 @@
     "tipoOperacion": "Factura (1 l\u00EDneas)",
     "estadoFinal": "Procesada correctamente",
     "errorTecnico": ""
+  },
+  {
+    "idPeticion": 1,
+    "fechaHora": "2026-12-02 09:03:52",
+    "tipoOperacion": "Factura (1 l\u00EDneas)",
+    "estadoFinal": "Procesada correctamente",
+    "errorTecnico": ""
+  },
+  {
+    "idPeticion": 4,
+    "fechaHora": "2026-12-02 09:05:04",
+    "tipoOperacion": "Factura (3 l\u00EDneas)",
+    "estadoFinal": "Procesada correctamente",
+    "errorTecnico": ""
   }
 ]
