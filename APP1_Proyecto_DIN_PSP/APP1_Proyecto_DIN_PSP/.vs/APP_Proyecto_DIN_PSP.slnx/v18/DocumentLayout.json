@@ -1,12 +1,258 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC90F41-40D6-40E0-BAF7-8901FFBE00D5}|App2\\App2.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app2\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFC90F41-40D6-40E0-BAF7-8901FFBE00D5}|App2\\App2.csproj|solutionrelative:app2\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC90F41-40D6-40E0-BAF7-8901FFBE00D5}|App2\\App2.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app2\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFC90F41-40D6-40E0-BAF7-8901FFBE00D5}|App2\\App2.csproj|solutionrelative:app2\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC90F41-40D6-40E0-BAF7-8901FFBE00D5}|App2\\App2.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app2\\viewmodels\\facturacionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFC90F41-40D6-40E0-BAF7-8901FFBE00D5}|App2\\App2.csproj|solutionrelative:app2\\viewmodels\\facturacionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC90F41-40D6-40E0-BAF7-8901FFBE00D5}|App2\\App2.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app2\\jsonmodels\\jsonpipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFC90F41-40D6-40E0-BAF7-8901FFBE00D5}|App2\\App2.csproj|solutionrelative:app2\\jsonmodels\\jsonpipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFC90F41-40D6-40E0-BAF7-8901FFBE00D5}|App2\\App2.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app2\\jsonmodels\\facturajsonmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFC90F41-40D6-40E0-BAF7-8901FFBE00D5}|App2\\App2.csproj|solutionrelative:app2\\jsonmodels\\facturajsonmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|solutionrelative:app1_proyecto_din_psp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|solutionrelative:app1_proyecto_din_psp\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|solutionrelative:app1_proyecto_din_psp\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|solutionrelative:app1_proyecto_din_psp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\models\\detallepedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|solutionrelative:app1_proyecto_din_psp\\models\\detallepedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|solutionrelative:app1_proyecto_din_psp\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\jsonmodels\\facturajsonmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|solutionrelative:app1_proyecto_din_psp\\jsonmodels\\facturajsonmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\data\\jsonpipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|solutionrelative:app1_proyecto_din_psp\\data\\jsonpipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|c:\\users\\user\\desktop\\desafiodin_psp_dm\\desafiodin_psp_dm\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\app1_proyecto_din_psp\\data\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC2EE845-948A-970C-D031-0E9AAAEAE039}|APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP.csproj|solutionrelative:app1_proyecto_din_psp\\data\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "App2\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "App2\\ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:54:59.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "App2\\ViewModels\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "App2\\ViewModels\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:54:49.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FacturacionViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\ViewModels\\FacturacionViewModel.cs",
+              "RelativeDocumentMoniker": "App2\\ViewModels\\FacturacionViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\ViewModels\\FacturacionViewModel.cs",
+              "RelativeToolTip": "App2\\ViewModels\\FacturacionViewModel.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:54:29.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JsonPipe.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\JsonModels\\JsonPipe.cs",
+              "RelativeDocumentMoniker": "App2\\JsonModels\\JsonPipe.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\JsonModels\\JsonPipe.cs",
+              "RelativeToolTip": "App2\\JsonModels\\JsonPipe.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:53:45.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FacturaJsonModels.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\JsonModels\\FacturaJsonModels.cs",
+              "RelativeDocumentMoniker": "App2\\JsonModels\\FacturaJsonModels.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\App2\\JsonModels\\FacturaJsonModels.cs",
+              "RelativeToolTip": "App2\\JsonModels\\FacturaJsonModels.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:53:42.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "APP1_Proyecto_DIN_PSP\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\AssemblyInfo.cs",
+              "RelativeToolTip": "APP1_Proyecto_DIN_PSP\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:53:39.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "APP1_Proyecto_DIN_PSP\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "APP1_Proyecto_DIN_PSP\\ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:53:36.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "APP1_Proyecto_DIN_PSP\\ViewModels\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "APP1_Proyecto_DIN_PSP\\ViewModels\\RelayCommand.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:53:28.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "APP1_Proyecto_DIN_PSP\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "APP1_Proyecto_DIN_PSP\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:53:20.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Detallepedido.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\Models\\Detallepedido.cs",
+              "RelativeDocumentMoniker": "APP1_Proyecto_DIN_PSP\\Models\\Detallepedido.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\Models\\Detallepedido.cs",
+              "RelativeToolTip": "APP1_Proyecto_DIN_PSP\\Models\\Detallepedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:35:21.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "APP1_Proyecto_DIN_PSP\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\Models\\Cliente.cs",
+              "RelativeToolTip": "APP1_Proyecto_DIN_PSP\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:35:13.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FacturaJsonModels.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\JsonModels\\FacturaJsonModels.cs",
+              "RelativeDocumentMoniker": "APP1_Proyecto_DIN_PSP\\JsonModels\\FacturaJsonModels.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\JsonModels\\FacturaJsonModels.cs",
+              "RelativeToolTip": "APP1_Proyecto_DIN_PSP\\JsonModels\\FacturaJsonModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:35:10.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "JsonPipe.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\Data\\JsonPipe.cs",
+              "RelativeDocumentMoniker": "APP1_Proyecto_DIN_PSP\\Data\\JsonPipe.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\Data\\JsonPipe.cs",
+              "RelativeToolTip": "APP1_Proyecto_DIN_PSP\\Data\\JsonPipe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:34:49.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\Data\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "APP1_Proyecto_DIN_PSP\\Data\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\desafioDIN_PSP_dm\\desafioDIN_PSP_dm\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\APP1_Proyecto_DIN_PSP\\Data\\GenericRepository.cs",
+              "RelativeToolTip": "APP1_Proyecto_DIN_PSP\\Data\\GenericRepository.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:34:39.311Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
